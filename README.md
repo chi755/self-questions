@@ -3,7 +3,7 @@
 
 
 ## 실행 방법
-python question.python
+python question.py
 
 ## 배운 것
 함수를 만들어 사용하면 오류를 찾는게 편하다
